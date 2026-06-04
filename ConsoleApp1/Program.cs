@@ -34,3 +34,5 @@ static void CreatePatients()
     long during = GC.GetTotalMemory(true);
     Console.WriteLine($"Memory During Allocation: {during / 1024} KB");
 }
+
+// this is GC code.
